@@ -16,42 +16,42 @@ var prizes = [
         {
         text: "Học bổng 10%",
         img: "images/10.png",
-        percentpage: 0.18
+        percentpage: 0.23
     },
     {
-        text: "Chúc bạn may mắn lần sau",
-        img: "images/hengaplai.png",
-        percentpage: 0.30
+        text: "Thẻ điện thoại 200K",
+        img: "images/thecao200k.png",
+        percentpage: 0.00
     },
         {
         text: "Học bổng 15%",
         img: "images/15.png",
-        percentpage: 0.10
+        percentpage: 0.15
     },
     {
         text: "Thẻ điện thoại 10K",
         img: "images/thecao10k.png",
-        percentpage: 0.19
+        percentpage: 0.25
     },
         {
         text: "Học bổng 20%",
         img: "images/20.png",
-        percentpage: 0.05
+        percentpage: 0.09
     },
     {
         text: "Thẻ điện thoại 20K",
         img: "images/thecao20k.png",
-        percentpage: 0.10
+        percentpage: 0.15
     },
         {
         text: "Học bổng 30%",
         img: "images/30.png",
-        percentpage: 0.02
+        percentpage: 0.04
     },
     {
         text: "Thẻ điện thoại 30K",
         img: "images/thecao30k.png",
-        percentpage: 0.05
+        percentpage: 0.08
     },
         {
         text: "Học bổng 50%",
